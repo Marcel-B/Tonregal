@@ -353,8 +353,8 @@ tonregal-restart [tonregal|navidrome]
 
 ### Überwachung
 
-Tonregal und Navidrome melden sich beim Monitoring-Stack (Prometheus, Loki, Grafana; Repository Tonwerk-AI,
-`deploy/monitoring/`, Dashboard „Tonregal“). Beides ist ohne Eintrag aus und wird in
+Tonregal und Navidrome melden sich beim Monitoring-Stack (Prometheus, Loki, Grafana; Repository
+`Marcel/monitoring` in Gitea, Dashboard „Tonregal“). Beides ist ohne Eintrag aus und wird in
 `/Volumes/T7/Musik/app/appsettings.Production.json` eingeschaltet:
 
 ```json

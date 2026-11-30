@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Meldet Tonregal und Navidrome beim Monitoring-Stack an (Tonwerk-AI, deploy/monitoring/):
+# Meldet Tonregal und Navidrome beim Monitoring-Stack an (Repository Marcel/monitoring in Gitea):
 #   1. schaltet in $MUSIC_ROOT/app/appsettings.Production.json /metrics und den Versand an Loki ein
 #      (andere Einträge bleiben),
 #   2. rollt den neuesten Stand von main aus, falls noch nicht geschehen, sonst startet es Tonregal neu,
@@ -118,7 +118,7 @@ cat <<NEXT
 Fertig auf $(hostname -s). Jetzt auf dem Proxmox-Host als root die Ziele eintragen (holt den Stack frisch von
 GitHub, samt Dashboard „Tonregal“, und startet ihn neu; .env und die anderen Ziele bleiben):
 
-  curl -fsSL https://codeload.github.com/Marcel-B/Tonwerk-AI/tar.gz/main | tar -xz --strip-components=2 -C /root Tonwerk-AI-main/deploy/monitoring
+  curl -fsSL https://gitea.idsrv.info/Marcel/monitoring/archive/main.tar.gz | tar -xz -C /root
   APP_TARGETS="tonregal=$name:443 navidrome=$name:4533" /root/monitoring/proxmox-lxc.sh
 
 Danach zeigt http://monitoring:9090/targets beide Ziele, Grafana das Dashboard „Tonregal“.
