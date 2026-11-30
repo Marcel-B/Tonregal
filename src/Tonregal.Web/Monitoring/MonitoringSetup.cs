@@ -15,7 +15,7 @@ using Tonregal.Infrastructure.Persistence;
 namespace Tonregal.Web.Monitoring;
 
 /// <summary>
-/// Anbindung an den Monitoring-Stack (Prometheus, Loki, Grafana; Tonwerk-AI <c>deploy/monitoring/</c>):
+/// Anbindung an den Monitoring-Stack (Prometheus, Loki, Grafana; Repository <c>Marcel/monitoring</c> in Gitea):
 /// <c>Monitoring:Metrics</c> schaltet <c>GET /metrics</c> ein, <c>Monitoring:Loki:Url</c> den Versand der
 /// Logzeilen. Beides ist ohne Eintrag aus.
 /// </summary>
